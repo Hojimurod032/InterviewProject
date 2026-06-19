@@ -15,7 +15,7 @@
 1. **Клонируйте репозиторий:**
 
 ```bash
-   git clone [https://github.com/username/repo-name.git](https://github.com/username/repo-name.git)
+   https://github.com/Hojimurod032/InterviewProject.git)
    cd repo-name
 
 
